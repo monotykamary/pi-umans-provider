@@ -51,6 +51,22 @@
     "maxTokens": 393215
   },
   {
+    "id": "umans-ergo-lab",
+    "name": "Umans Ergo (lab)",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 131071
+  },
+  {
     "id": "umans-flash",
     "name": "Umans Flash",
     "reasoning": true,
