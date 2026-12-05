@@ -1,1 +1,19 @@
-{}
+{
+  "umans-ergo-lab": {
+    "id": "umans-ergo-lab",
+    "name": "Umans Ergo (lab)",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 131071,
+    "deprecatedAt": "2026-12-05T07:26:39.601Z"
+  }
+}

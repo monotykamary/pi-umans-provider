@@ -51,8 +51,8 @@
     "maxTokens": 393215
   },
   {
-    "id": "umans-ergo-lab",
-    "name": "Umans Ergo (lab)",
+    "id": "umans-ergo",
+    "name": "Umans Ergo",
     "reasoning": true,
     "input": [
       "text"
