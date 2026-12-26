@@ -34,8 +34,9 @@ _A [pi](https://github.com/earendil-works/pi-coding-agent) provider extension wi
 | DeepSeek V4.1 Flash 1214 (lab) | — | 1.0M | ✅ | ✅ | 393K |
 | Ergo | Amazon Ergo | 1.0M | ❌ | ✅ | 131K |
 | Flash | DeepSeek-V4.1-Flash-1214 | 1.0M | ✅ | ✅ | 33K |
-| GLM 5.3 | GLM-5.3 | 1.0M | ❌ | ✅ | 131K |
-| GLM 5.4 (lab) | GLM-5.4 | 1.0M | ✅ | ✅ | 131K |
+| GLM 5.3 | — | 1.0M | ❌ | ✅ | 131K |
+| GLM 5.4 | GLM-5.4 | 1.0M | ✅ | ✅ | 131K |
+| GLM 5.4 (lab) | — | 1.0M | ✅ | ✅ | 131K |
 | Kimi K3.1 Pro | Kimi K3.1 Pro | 1.0M | ✅ | ✅ | 131K |
 
 > **Note:** `umans-flash-beta` is deprecated (sunset 2026-06-07). Use `umans-flash` instead.

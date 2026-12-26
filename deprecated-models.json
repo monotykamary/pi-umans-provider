@@ -34,5 +34,40 @@
     "contextWindow": 1048576,
     "maxTokens": 393215,
     "deprecatedAt": "2026-12-16T11:39:47.423Z"
+  },
+  "umans-glm-5.3": {
+    "id": "umans-glm-5.3",
+    "name": "Umans GLM 5.3",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 131071,
+    "deprecatedAt": "2026-12-26T05:38:19.045Z"
+  },
+  "umans-glm-5.4-lab": {
+    "id": "umans-glm-5.4-lab",
+    "name": "Umans GLM 5.4 (lab)",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 131071,
+    "deprecatedAt": "2026-12-26T05:38:19.045Z"
   }
 }
