@@ -30,8 +30,6 @@ _A [pi](https://github.com/earendil-works/pi-coding-agent) provider extension wi
 |-------|------|---------|--------|-----------|------------|
 | Coder | DeepSeek-V4.1-Flash-1214 | 1.0M | ✅ | ✅ | 33K |
 | DeepSeek V4.1 Flash | DeepSeek-V4.1-Flash-1214 | 1.0M | ✅ | ✅ | 393K |
-| DeepSeek V4.1 Flash 1017 | — | 1.0M | ✅ | ✅ | 393K |
-| DeepSeek V4.1 Flash 1214 (lab) | — | 1.0M | ✅ | ✅ | 393K |
 | Ergo | Amazon Ergo | 1.0M | ❌ | ✅ | 131K |
 | Flash | DeepSeek-V4.1-Flash-1214 | 1.0M | ✅ | ✅ | 33K |
 | GLM 5.3 | — | 1.0M | ❌ | ✅ | 131K |
